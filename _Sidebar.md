@@ -1,0 +1,1 @@
+https://github.com/fi2006sal/fisal2006.wiki.git
